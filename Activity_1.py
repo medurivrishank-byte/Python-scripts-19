@@ -1,0 +1,11 @@
+empty_list=[]
+print(empty_list)
+num_list=[1,2,3,4,5]
+print(num_list)
+triples=['a','b','c']*3
+print(triples)
+lista=[1,4,6,'abc','twenty']
+lista=lista[::-1]
+print(lista)
+lista.reverse()
+print(lista)
